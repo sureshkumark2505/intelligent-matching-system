@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+faker
+nltk
+matplotlib
+seaborn
+flask
+flask-cors
